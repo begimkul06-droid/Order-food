@@ -1,3 +1,4 @@
+import { memo } from 'react';
 import mainBg from '../assets/images/main_bg.jpg';
 
 function Summary() {
@@ -24,4 +25,4 @@ function Summary() {
     );
 }
 
-export default Summary;
+export default memo(Summary);

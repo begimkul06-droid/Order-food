@@ -1,5 +1,6 @@
 import { MenuTypes } from '../../App';
 import MenuItem from './MenuItem';
+
 type MenuInnerTypes = MenuTypes;
 
 function Menu(props: {

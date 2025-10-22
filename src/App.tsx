@@ -2,7 +2,7 @@ import { lazy, Suspense, useCallback, useState } from "react";
 import Header from "./components/Header";
 import Menu from "./components/menu/Menu";
 import Summary from "./components/Summary";
-import Modal from "./components/UI/Modal";
+import Modal from "./components/orders/UI/Modal";
 
 const Orders = lazy(() => import("./components/orders/Orders"));
 
